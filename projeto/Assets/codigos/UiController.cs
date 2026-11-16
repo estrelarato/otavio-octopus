@@ -13,10 +13,5 @@ public class UiController : MonoBehaviour
         {
             winPanel.SetActive(false);
         }
-
-        if (GameManager.Instance != null)
-        {
-            GameManager.Instance.RegistrarUI(this);
-        }
     }
 }

@@ -1,4 +1,3 @@
-using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using Unity.Cinemachine;
@@ -18,7 +17,6 @@ public class PlayerSpawn : MonoBehaviour
     private void Start()
     {
         InstanciarJogadores();
-        StartCoroutine(AguardarEAtualizarEstrelas());
     }
 
     public void InstanciarJogadores()
@@ -39,11 +37,28 @@ public class PlayerSpawn : MonoBehaviour
             pairWithDevice: Keyboard.current
         );
 
-        ConfigurarJogador(p1, 0, spawnPointP1, OutputChannels.Channel01);
-        ConfigurarJogador(p2, 1, spawnPointP2, OutputChannels.Channel02);
+        RoboData dataP1 = null;
+        RoboData dataP2 = null;
+        bool mesmoRobo = false;
+
+        if (GameManager.Instance != null && GameManager.Instance.listaRobos.Length > 0)
+        {
+            dataP1 = GameManager.Instance.roboEscolhidoP1 != null
+                ? GameManager.Instance.roboEscolhidoP1
+                : GameManager.Instance.listaRobos[0];
+
+            dataP2 = GameManager.Instance.roboEscolhidoP2 != null
+                ? GameManager.Instance.roboEscolhidoP2
+                : GameManager.Instance.listaRobos[0];
+
+            mesmoRobo = (dataP1 == dataP2);
+        }
+
+        ConfigurarJogador(p1, 0, spawnPointP1, OutputChannels.Channel01, dataP1, false);
+        ConfigurarJogador(p2, 1, spawnPointP2, OutputChannels.Channel02, dataP2, mesmoRobo);
     }
 
-    private void ConfigurarJogador(PlayerInput player, int index, Transform spawn, OutputChannels channel)
+    private void ConfigurarJogador(PlayerInput player, int index, Transform spawn, OutputChannels channel, RoboData data, bool usarCorSecundaria)
     {
         if (player == null) return;
 
@@ -57,6 +72,12 @@ public class PlayerSpawn : MonoBehaviour
         if (collector != null)
         {
             collector.playerIndex = index;
+        }
+
+        RoboCombate combate = player.GetComponent<RoboCombate>();
+        if (combate != null && data != null)
+        {
+            combate.AplicarConfiguracaoRobo(data, index, usarCorSecundaria);
         }
 
         if (GameManager.Instance != null)
@@ -74,23 +95,6 @@ public class PlayerSpawn : MonoBehaviour
         if (brain != null)
         {
             brain.ChannelMask = channel;
-        }
-    }
-
-    private IEnumerator AguardarEAtualizarEstrelas()
-    {
-        yield return null;
-
-        if (GameManager.Instance != null)
-        {
-            GameManager.Instance.estrelasColetadasTotal = 0;
-            GameManager.Instance.p1Score = 0;
-            GameManager.Instance.p2Score = 0;
-
-            Pickup[] estrelas = FindObjectsByType<Pickup>(FindObjectsSortMode.None);
-            GameManager.Instance.totalEstrelasNaCena = estrelas.Length;
-
-            Debug.Log($"[VARREDURA_INICIAL] Identificamos um total de {estrelas.Length} estrelas no nivel atual.");
         }
     }
 }

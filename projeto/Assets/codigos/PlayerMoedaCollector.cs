@@ -5,24 +5,20 @@ using System.Collections.Generic;
 
 public class PlayerMoedaCollector : MonoBehaviour
 {
-    public int playerIndex = -1; 
+    public int playerIndex = -1;
 
     [Header("Aumento de Velocidade (Moedas)")]
     [SerializeField] private float incrementoVelocidade = 0.5f;
-    [SerializeField] private float velocidadeMaxima = 12.0f;
+    [SerializeField] private float velocidadeMaxima = 14.0f;
 
-    private int moedaCount = 0;
     private ThirdPersonController controller;
+    private RoboCombate roboCombate;
     private HashSet<GameObject> objetosProcessados = new HashSet<GameObject>();
 
     private void Awake()
     {
         controller = GetComponent<ThirdPersonController>();
-        ObterPlayerIndex();
-    }
-
-    private void Start()
-    {
+        roboCombate = GetComponent<RoboCombate>();
         ObterPlayerIndex();
     }
 
@@ -50,30 +46,32 @@ public class PlayerMoedaCollector : MonoBehaviour
 
     private void ProcessarColeta(GameObject item)
     {
-        if (item == null) return;
-
-        if (objetosProcessados.Contains(item)) return;
+        if (item == null || objetosProcessados.Contains(item)) return;
 
         ObterPlayerIndex();
+        int idx = playerIndex >= 0 ? playerIndex : 0;
 
         if (item.CompareTag("Moeda"))
         {
             objetosProcessados.Add(item);
-            moedaCount++;
-            
+
             AumentarVelocidade();
-            PlayerObserverManager.NotifyMoedaCollected(playerIndex >= 0 ? playerIndex : 0);
-            
-            Destroy(item);
-        }
-        else
-        {
-            Pickup pickup = item.GetComponent<Pickup>();
-            if (pickup != null)
+
+            if (roboCombate != null)
             {
-                objetosProcessados.Add(item);
-                pickup.Coletar(playerIndex >= 0 ? playerIndex : 0);
+                roboCombate.AdicionarMoeda();
             }
+
+            if (GameManager.Instance != null)
+            {
+                GameManager.Instance.RegistrarMoeda(idx);
+            }
+            else
+            {
+                PlayerObserverManager.NotifyMoedaCollected(idx);
+            }
+
+            Destroy(item);
         }
     }
 
@@ -82,7 +80,7 @@ public class PlayerMoedaCollector : MonoBehaviour
         if (controller != null)
         {
             controller.MoveSpeed = Mathf.Min(controller.MoveSpeed + incrementoVelocidade, velocidadeMaxima);
-            controller.SprintSpeed = Mathf.Min(controller.SprintSpeed + incrementoVelocidade, velocidadeMaxima * 1.5f);
+            controller.SprintSpeed = Mathf.Min(controller.SprintSpeed + incrementoVelocidade, velocidadeMaxima * 1.4f);
         }
     }
 }

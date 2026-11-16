@@ -25,16 +25,14 @@ public class ControladorCoin : MonoBehaviour
         AtualizarTexto(0);
     }
 
-    private void UpdateCoinText(int totalMoedas)
+    private void UpdateCoinText(int playerQueColetou)
     {
+        if (playerQueColetou != targetPlayerIndex) return;
+
         if (GameManager.Instance != null)
         {
-            int pontuacaoJogador = (targetPlayerIndex == 0) ? GameManager.Instance.p1Score : GameManager.Instance.p2Score;
-            AtualizarTexto(pontuacaoJogador);
-        }
-        else
-        {
-            AtualizarTexto(totalMoedas);
+            int moedasJogador = (targetPlayerIndex == 0) ? GameManager.Instance.p1Moedas : GameManager.Instance.p2Moedas;
+            AtualizarTexto(moedasJogador);
         }
     }
 
@@ -42,8 +40,7 @@ public class ControladorCoin : MonoBehaviour
     {
         if (coinText != null)
         {
-            string prefixo = "Moedas: ";
-            coinText.text = prefixo + valor;
+            coinText.text = "Moedas: " + valor;
         }
     }
 }

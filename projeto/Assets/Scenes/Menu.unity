@@ -176,7 +176,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Iniciar
+  m_text: jogar
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -585,7 +585,7 @@ GameObject:
   - component: {fileID: 667552618}
   - component: {fileID: 667552617}
   m_Layer: 5
-  m_Name: Panel.telainiciai
+  m_Name: tela i
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -624,7 +624,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -663,7 +663,7 @@ GameObject:
   - component: {fileID: 678078808}
   - component: {fileID: 678078811}
   m_Layer: 5
-  m_Name: Button.Iniciar
+  m_Name: botao iniciar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -795,7 +795,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cba10e3f4e785de41901c94a901803a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  sceneName: Jogo
+  sceneName: SelecaoRobo
 --- !u!1 &792624079
 GameObject:
   m_ObjectHideFlags: 0

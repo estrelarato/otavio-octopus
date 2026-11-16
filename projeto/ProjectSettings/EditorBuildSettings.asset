@@ -15,10 +15,16 @@ EditorBuildSettings:
     path: Assets/Scenes/Menu.unity
     guid: 6d995547cce00d7458f743b91ce073a5
   - enabled: 1
+    path: Assets/Scenes/SelecaoRobo.unity
+    guid: ad3a8110e33ef8048bbfee93bc3b48fa
+  - enabled: 1
     path: Assets/Scenes/Jogo.unity
     guid: 08ebe5d49ca7a614fb47538dfc082a3e
   - enabled: 1
     path: Assets/Scenes/GUI.unity
     guid: ce7cd2d7a4b645b4fbc4108137e327f7
+  - enabled: 1
+    path: Assets/Scenes/Vitoria.unity
+    guid: 0ba9df25ea905d24ca620c3f05b15e0f
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
