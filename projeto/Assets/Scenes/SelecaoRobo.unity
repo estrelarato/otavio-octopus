@@ -223,7 +223,6 @@ GameObject:
   - component: {fileID: 159275396}
   - component: {fileID: 159275395}
   - component: {fileID: 159275394}
-  - component: {fileID: 159275397}
   m_Layer: 5
   m_Name: Button (1)
   m_TagString: Untagged
@@ -248,7 +247,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 98, y: -247}
+  m_AnchoredPosition: {x: 678, y: -247}
   m_SizeDelta: {x: 38.1444, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &159275394
@@ -295,7 +294,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 159275397}
+      - m_Target: {fileID: 1917044583}
         m_TargetAssemblyTypeName: SelecaoUI, Assembly-CSharp
         m_MethodName: TrocarRoboP2
         m_Mode: 3
@@ -345,24 +344,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 159275392}
   m_CullTransparentMesh: 1
---- !u!114 &159275397
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 159275392}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b5c8fc0c5c277df49a9c8952b8754f04, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SelecaoUI
-  nomeRoboP1: {fileID: 0}
-  statusRoboP1: {fileID: 0}
-  btnConfirmarP1: {fileID: 0}
-  nomeRoboP2: {fileID: 0}
-  statusRoboP2: {fileID: 0}
-  btnConfirmarP2: {fileID: 0}
 --- !u!1 &293531882
 GameObject:
   m_ObjectHideFlags: 0
@@ -467,7 +448,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: -363.63647, w: -377.62158}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -497,7 +478,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 180, y: 139}
+  m_AnchoredPosition: {x: 760, y: 540}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &560026931
@@ -512,7 +493,6 @@ GameObject:
   - component: {fileID: 560026935}
   - component: {fileID: 560026934}
   - component: {fileID: 560026933}
-  - component: {fileID: 560026936}
   m_Layer: 5
   m_Name: Button
   m_TagString: Untagged
@@ -537,7 +517,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -502.9278, y: -247}
+  m_AnchoredPosition: {x: -1019.9278, y: -171}
   m_SizeDelta: {x: 38.1444, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &560026933
@@ -584,7 +564,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 560026936}
+      - m_Target: {fileID: 1917044583}
         m_TargetAssemblyTypeName: SelecaoUI, Assembly-CSharp
         m_MethodName: TrocarRoboP1
         m_Mode: 3
@@ -634,24 +614,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 560026931}
   m_CullTransparentMesh: 1
---- !u!114 &560026936
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 560026931}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b5c8fc0c5c277df49a9c8952b8754f04, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SelecaoUI
-  nomeRoboP1: {fileID: 0}
-  statusRoboP1: {fileID: 0}
-  btnConfirmarP1: {fileID: 0}
-  nomeRoboP2: {fileID: 0}
-  statusRoboP2: {fileID: 0}
-  btnConfirmarP2: {fileID: 0}
 --- !u!1 &653159837
 GameObject:
   m_ObjectHideFlags: 0
@@ -664,7 +626,6 @@ GameObject:
   - component: {fileID: 653159841}
   - component: {fileID: 653159840}
   - component: {fileID: 653159839}
-  - component: {fileID: 653159842}
   m_Layer: 5
   m_Name: Button (3)
   m_TagString: Untagged
@@ -689,7 +650,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 502.9278, y: -247}
+  m_AnchoredPosition: {x: 1082.9277, y: -247}
   m_SizeDelta: {x: 38.1444, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &653159839
@@ -736,7 +697,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 653159842}
+      - m_Target: {fileID: 1917044583}
         m_TargetAssemblyTypeName: SelecaoUI, Assembly-CSharp
         m_MethodName: TrocarRoboP2
         m_Mode: 3
@@ -786,24 +747,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 653159837}
   m_CullTransparentMesh: 1
---- !u!114 &653159842
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 653159837}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b5c8fc0c5c277df49a9c8952b8754f04, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SelecaoUI
-  nomeRoboP1: {fileID: 0}
-  statusRoboP1: {fileID: 0}
-  btnConfirmarP1: {fileID: 0}
-  nomeRoboP2: {fileID: 0}
-  statusRoboP2: {fileID: 0}
-  btnConfirmarP2: {fileID: 0}
 --- !u!1 &734797152
 GameObject:
   m_ObjectHideFlags: 0
@@ -866,7 +809,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 734797154}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1917044583}
+        m_TargetAssemblyTypeName: SelecaoUI, Assembly-CSharp
+        m_MethodName: ConfirmarP2
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &734797154
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -922,7 +877,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 302, y: -247}
+  m_AnchoredPosition: {x: 882, y: -247}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &748414819
@@ -1023,15 +978,15 @@ RectTransform:
   - {fileID: 1587981293}
   - {fileID: 1975890091}
   - {fileID: 1287585929}
-  - {fileID: 938929584}
-  - {fileID: 1647158070}
   - {fileID: 960317786}
-  - {fileID: 293531885}
   - {fileID: 1604454205}
   - {fileID: 2104128851}
   - {fileID: 560026932}
-  - {fileID: 159275393}
   - {fileID: 2129512872}
+  - {fileID: 938929584}
+  - {fileID: 1647158070}
+  - {fileID: 293531885}
+  - {fileID: 159275393}
   - {fileID: 653159838}
   - {fileID: 734797156}
   - {fileID: 1917044582}
@@ -1350,7 +1305,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 180, y: 228}
+  m_AnchoredPosition: {x: 760, y: 629}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &938929585
@@ -1557,7 +1512,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: -324.2738, w: -260.3015}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1587,7 +1542,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -408, y: 80}
+  m_AnchoredPosition: {x: -925, y: 156}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1198644025
@@ -1830,7 +1785,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -411, y: 228}
+  m_AnchoredPosition: {x: -928, y: 630}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1287585930
@@ -2104,8 +2059,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 297.83508, y: 0}
-  m_SizeDelta: {x: -595.6702, y: 0}
+  m_AnchoredPosition: {x: 831, y: 0}
+  m_SizeDelta: {x: -1662, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1587981294
 MonoBehaviour:
@@ -2249,7 +2204,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: -394.86414, w: -304.4204}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -2279,7 +2234,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -408, y: 139}
+  m_AnchoredPosition: {x: -925, y: 526}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1647158067
@@ -2386,7 +2341,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: -284.3811, w: -225.53558}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -2416,7 +2371,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 180, y: 80}
+  m_AnchoredPosition: {x: 760, y: 80}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1773811117
@@ -2777,8 +2732,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -299.5, y: 0}
-  m_SizeDelta: {x: -599, y: 0}
+  m_AnchoredPosition: {x: -809.7355, y: 0}
+  m_SizeDelta: {x: -1619.3911, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1975890092
 MonoBehaviour:
@@ -3017,7 +2972,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2104128849}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1917044583}
+        m_TargetAssemblyTypeName: SelecaoUI, Assembly-CSharp
+        m_MethodName: ConfirmarP1
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2104128849
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3073,7 +3040,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -298.9278, y: -247}
+  m_AnchoredPosition: {x: -815.9278, y: -171}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2129512871
@@ -3088,7 +3055,6 @@ GameObject:
   - component: {fileID: 2129512875}
   - component: {fileID: 2129512874}
   - component: {fileID: 2129512873}
-  - component: {fileID: 2129512876}
   m_Layer: 5
   m_Name: Button (2)
   m_TagString: Untagged
@@ -3113,7 +3079,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -98, y: -247}
+  m_AnchoredPosition: {x: -615, y: -171}
   m_SizeDelta: {x: 38.1444, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2129512873
@@ -3160,7 +3126,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 2129512876}
+      - m_Target: {fileID: 1917044583}
         m_TargetAssemblyTypeName: SelecaoUI, Assembly-CSharp
         m_MethodName: TrocarRoboP1
         m_Mode: 3
@@ -3210,24 +3176,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2129512871}
   m_CullTransparentMesh: 1
---- !u!114 &2129512876
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2129512871}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b5c8fc0c5c277df49a9c8952b8754f04, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SelecaoUI
-  nomeRoboP1: {fileID: 0}
-  statusRoboP1: {fileID: 0}
-  btnConfirmarP1: {fileID: 0}
-  nomeRoboP2: {fileID: 0}
-  statusRoboP2: {fileID: 0}
-  btnConfirmarP2: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

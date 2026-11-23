@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e4f4b6502cc48a488ade3066984818d, type: 3}
+  m_Name: Compacto
+  m_EditorClassIdentifier: Assembly-CSharp::RoboData
+  nomeRobo: Compacto
+  modeloVisualPrefab: {fileID: 825719555866366699, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+  corPrimaria: {fileID: 2100000, guid: f8091962aa1da6e46a002dd0bb134471, type: 2}
+  corSecundaria: {fileID: 2100000, guid: 6b242388c38238143abdafea0bcac65f, type: 2}
+  escala: 0.75
+  velocidadeInicial: 7.5
+  forcaEmpurraoBase: 14
+  alcanceEmpurrao: 2.5
+  tempoRecargaEmpurrao: 1.8

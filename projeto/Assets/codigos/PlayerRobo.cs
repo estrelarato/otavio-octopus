@@ -18,4 +18,12 @@ public class PlayerRobo : MonoBehaviour
             starterInputs.MoveInput(context.ReadValue<Vector2>());
         }
     }
+
+    public void OnJump(InputAction.CallbackContext context)
+    {
+        if (starterInputs != null)
+        {
+            starterInputs.JumpInput(context.ReadValueAsButton());
+        }
+    }
 }

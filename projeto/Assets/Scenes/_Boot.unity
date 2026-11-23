@@ -148,10 +148,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ab73cdb4cad777246a3b5eeee01e0a25, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  p1Score: 0
-  p2Score: 0
-  totalEstrelasNaCena: 6
-  estrelasColetadasTotal: 0
+  listaRobos:
+  - {fileID: 11400000, guid: a8ad45f965a502c4880557113d3db334, type: 2}
+  - {fileID: 11400000, guid: 3ee11e81dc69e9d4b97db5f09c951a63, type: 2}
+  - {fileID: 11400000, guid: c6cde7d3402c1d247987141bb05482e4, type: 2}
+  - {fileID: 11400000, guid: e8a2a59e58c129f49b3e7bb6fa1ad650, type: 2}
+  - {fileID: 11400000, guid: fa650db82a65bdd41aeb78b26ea9c4a0, type: 2}
+  roboEscolhidoP1: {fileID: 0}
+  roboEscolhidoP2: {fileID: 0}
+  roundsP1: 0
+  roundsP2: 0
+  jogadorVencedor: 0
+  roboVencedor: {fileID: 0}
+  p1Moedas: 0
+  p2Moedas: 0
 --- !u!4 &1083597074
 Transform:
   m_ObjectHideFlags: 0
