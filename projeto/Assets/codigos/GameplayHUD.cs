@@ -21,7 +21,7 @@ public class GameplayHUD : MonoBehaviour
         PlayerObserverManager.OnRoundsUpdated -= AtualizarRounds;
     }
 
-    private void Start()
+    private void Update()
     {
         if (GameManager.Instance != null)
         {
